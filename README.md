@@ -1,0 +1,1 @@
+# Gestionarea_Formelor_Geometrice
